@@ -1,0 +1,25 @@
+﻿anio,mes_num,anio_mes,nombre_mes,metrica,valor_absoluto,valor_normalizado_0_100,z_score,indice_base_100
+2025,1,2025-01,Enero,Siniestros Viales,6482.0,30.02,-1.319,100.00
+2025,1,2025-01,Enero,Viajes en Taxi,3251164.0,7.85,-1.376,100.00
+2025,2,2025-02,Febrero,Siniestros Viales,5987.0,0.00,-2.326,92.36
+2025,2,2025-02,Febrero,Viajes en Taxi,3305026.0,13.76,-1.203,101.66
+2025,3,2025-03,Marzo,Siniestros Viales,7035.0,63.55,-0.193,108.53
+2025,3,2025-03,Marzo,Viajes en Taxi,3825555.0,70.88,0.469,117.67
+2025,4,2025-04,Abril,Siniestros Viales,6924.0,56.82,-0.419,106.82
+2025,4,2025-04,Abril,Viajes en Taxi,3670526.0,53.87,-0.029,112.90
+2025,5,2025-05,Mayo,Siniestros Viales,7636.0,100.00,1.03,117.80
+2025,5,2025-05,Mayo,Viajes en Taxi,4090902.0,100.00,1.322,125.83
+2025,6,2025-06,Junio,Siniestros Viales,7486.0,90.90,0.725,115.49
+2025,6,2025-06,Junio,Viajes en Taxi,3868175.0,75.56,0.606,118.98
+2025,7,2025-07,Julio,Siniestros Viales,7415.0,86.60,0.58,114.39
+2025,7,2025-07,Julio,Viajes en Taxi,3493675.0,34.46,-0.597,107.46
+2025,8,2025-08,Agosto,Siniestros Viales,6992.0,60.95,-0.281,107.87
+2025,8,2025-08,Agosto,Viajes en Taxi,3179634.0,0.00,-1.606,97.80
+2025,9,2025-09,Septiembre,Siniestros Viales,7538.0,94.06,0.831,116.29
+2025,9,2025-09,Septiembre,Viajes en Taxi,3837025.0,72.14,0.506,118.02
+2025,10,2025-10,Octubre,Siniestros Viales,7538.0,94.06,0.831,116.29
+2025,10,2025-10,Octubre,Viajes en Taxi,3942602.0,83.73,0.845,121.27
+2025,11,2025-11,Noviembre,Siniestros Viales,7149.0,70.47,0.039,110.29
+2025,11,2025-11,Noviembre,Viajes en Taxi,3642273.0,50.77,-0.12,112.03
+2025,12,2025-12,Diciembre,Siniestros Viales,7377.0,84.29,0.503,113.81
+2025,12,2025-12,Diciembre,Viajes en Taxi,4048109.0,95.30,1.184,124.51

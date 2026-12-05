@@ -1,0 +1,1523 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='33a436a7603288c7a7762ca144e94451d0b8bc0ce68e9ab481143f28f1b2e2d6' _.fcp.WorkbookFingerprinting.true...creator-author-id='33a436a7603288c7a7762ca144e94451d0b8bc0ce68e9ab481143f28f1b2e2d6' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='57df808017ef029fe2e688d075f1b8967d5be3d9d32eadbf572a104f87695506' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='57df808017ef029fe2e688d075f1b8967d5be3d9d32eadbf572a104f87695506' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='gold_viz1_viajes_mensuales+' inline='true' name='federated.1mqxhta1cw7lfu166jhty1u86gc8' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='gold_viz1_viajes_mensuales' name='textscan.0tfhtuk1yr226p19tlh4505idfbu'>
+            <connection class='textscan' directory='Data/BigData' filename='gold_viz1_viajes_mensuales.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz1_viajes_mensuales.csv' table='[gold_viz1_viajes_mensuales#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+              <column datatype='integer' name='anio' ordinal='0' />
+              <column datatype='integer' name='mes_num' ordinal='1' />
+              <column datatype='string' name='anio_mes' ordinal='2' />
+              <column datatype='string' name='nombre_mes' ordinal='3' />
+              <column datatype='integer' name='total_viajes' ordinal='4' />
+              <column datatype='real' name='total_viajes_millones' ordinal='5' />
+              <column datatype='real' name='distancia_promedio_mi' ordinal='6' />
+              <column datatype='real' name='tarifa_promedio_usd' ordinal='7' />
+              <column datatype='real' name='duracion_promedio_min' ordinal='8' />
+              <column datatype='real' name='promedio_anual_viajes' ordinal='9' />
+              <column datatype='real' name='variacion_pct_mensual' ordinal='10' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz2_siniestros_mensuales.csv' table='[gold_viz2_siniestros_mensuales#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+              <column datatype='integer' name='anio' ordinal='0' />
+              <column datatype='integer' name='mes_num' ordinal='1' />
+              <column datatype='string' name='anio_mes' ordinal='2' />
+              <column datatype='string' name='nombre_mes' ordinal='3' />
+              <column datatype='integer' name='total_siniestros' ordinal='4' />
+              <column datatype='integer' name='total_heridos' ordinal='5' />
+              <column datatype='integer' name='total_fallecidos' ordinal='6' />
+              <column datatype='real' name='siniestros_por_100k_viajes' ordinal='7' />
+              <column datatype='real' name='promedio_anual_siniestros' ordinal='8' />
+              <column datatype='real' name='variacion_pct_mensual' ordinal='9' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz3_series_normalizadas.csv' table='[gold_viz3_series_normalizadas#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+              <column datatype='integer' name='anio' ordinal='0' />
+              <column datatype='integer' name='mes_num' ordinal='1' />
+              <column datatype='string' name='anio_mes' ordinal='2' />
+              <column datatype='string' name='nombre_mes' ordinal='3' />
+              <column datatype='string' name='metrica' ordinal='4' />
+              <column datatype='real' name='valor_absoluto' ordinal='5' />
+              <column datatype='real' name='valor_normalizado_0_100' ordinal='6' />
+              <column datatype='real' name='z_score' ordinal='7' />
+              <column datatype='real' name='indice_base_100' ordinal='8' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz4_ranking_distrital.csv' table='[gold_viz4_ranking_distrital#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+              <column datatype='integer' name='anio' ordinal='0' />
+              <column datatype='integer' name='mes_num' ordinal='1' />
+              <column datatype='string' name='anio_mes' ordinal='2' />
+              <column datatype='string' name='nombre_mes' ordinal='3' />
+              <column datatype='string' name='borough' ordinal='4' />
+              <column datatype='integer' name='ranking_anual' ordinal='5' />
+              <column datatype='integer' name='total_siniestros' ordinal='6' />
+              <column datatype='integer' name='total_heridos' ordinal='7' />
+              <column datatype='integer' name='total_fallecidos' ordinal='8' />
+              <column datatype='integer' name='total_anual_borough' ordinal='9' />
+              <column datatype='real' name='pct_del_mes' ordinal='10' />
+              <column datatype='real' name='pct_anual_borough' ordinal='11' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[anio (gold_viz2_siniestros_mensuales.csv)]' value='[gold_viz2_siniestros_mensuales.csv].[anio]' />
+          <map key='[anio (gold_viz3_series_normalizadas.csv)]' value='[gold_viz3_series_normalizadas.csv].[anio]' />
+          <map key='[anio (gold_viz4_ranking_distrital.csv)]' value='[gold_viz4_ranking_distrital.csv].[anio]' />
+          <map key='[anio]' value='[gold_viz1_viajes_mensuales.csv].[anio]' />
+          <map key='[anio_mes (gold_viz2_siniestros_mensuales.csv)]' value='[gold_viz2_siniestros_mensuales.csv].[anio_mes]' />
+          <map key='[anio_mes (gold_viz3_series_normalizadas.csv)]' value='[gold_viz3_series_normalizadas.csv].[anio_mes]' />
+          <map key='[anio_mes (gold_viz4_ranking_distrital.csv)]' value='[gold_viz4_ranking_distrital.csv].[anio_mes]' />
+          <map key='[anio_mes]' value='[gold_viz1_viajes_mensuales.csv].[anio_mes]' />
+          <map key='[borough]' value='[gold_viz4_ranking_distrital.csv].[borough]' />
+          <map key='[distancia_promedio_mi]' value='[gold_viz1_viajes_mensuales.csv].[distancia_promedio_mi]' />
+          <map key='[duracion_promedio_min]' value='[gold_viz1_viajes_mensuales.csv].[duracion_promedio_min]' />
+          <map key='[indice_base_100]' value='[gold_viz3_series_normalizadas.csv].[indice_base_100]' />
+          <map key='[mes_num (gold_viz2_siniestros_mensuales.csv)]' value='[gold_viz2_siniestros_mensuales.csv].[mes_num]' />
+          <map key='[mes_num (gold_viz3_series_normalizadas.csv)]' value='[gold_viz3_series_normalizadas.csv].[mes_num]' />
+          <map key='[mes_num (gold_viz4_ranking_distrital.csv)]' value='[gold_viz4_ranking_distrital.csv].[mes_num]' />
+          <map key='[mes_num]' value='[gold_viz1_viajes_mensuales.csv].[mes_num]' />
+          <map key='[metrica]' value='[gold_viz3_series_normalizadas.csv].[metrica]' />
+          <map key='[nombre_mes (gold_viz2_siniestros_mensuales.csv)]' value='[gold_viz2_siniestros_mensuales.csv].[nombre_mes]' />
+          <map key='[nombre_mes (gold_viz3_series_normalizadas.csv)]' value='[gold_viz3_series_normalizadas.csv].[nombre_mes]' />
+          <map key='[nombre_mes (gold_viz4_ranking_distrital.csv)]' value='[gold_viz4_ranking_distrital.csv].[nombre_mes]' />
+          <map key='[nombre_mes]' value='[gold_viz1_viajes_mensuales.csv].[nombre_mes]' />
+          <map key='[pct_anual_borough]' value='[gold_viz4_ranking_distrital.csv].[pct_anual_borough]' />
+          <map key='[pct_del_mes]' value='[gold_viz4_ranking_distrital.csv].[pct_del_mes]' />
+          <map key='[promedio_anual_siniestros]' value='[gold_viz2_siniestros_mensuales.csv].[promedio_anual_siniestros]' />
+          <map key='[promedio_anual_viajes]' value='[gold_viz1_viajes_mensuales.csv].[promedio_anual_viajes]' />
+          <map key='[ranking_anual]' value='[gold_viz4_ranking_distrital.csv].[ranking_anual]' />
+          <map key='[siniestros_por_100k_viajes]' value='[gold_viz2_siniestros_mensuales.csv].[siniestros_por_100k_viajes]' />
+          <map key='[tarifa_promedio_usd]' value='[gold_viz1_viajes_mensuales.csv].[tarifa_promedio_usd]' />
+          <map key='[total_anual_borough]' value='[gold_viz4_ranking_distrital.csv].[total_anual_borough]' />
+          <map key='[total_fallecidos (gold_viz4_ranking_distrital.csv)]' value='[gold_viz4_ranking_distrital.csv].[total_fallecidos]' />
+          <map key='[total_fallecidos]' value='[gold_viz2_siniestros_mensuales.csv].[total_fallecidos]' />
+          <map key='[total_heridos (gold_viz4_ranking_distrital.csv)]' value='[gold_viz4_ranking_distrital.csv].[total_heridos]' />
+          <map key='[total_heridos]' value='[gold_viz2_siniestros_mensuales.csv].[total_heridos]' />
+          <map key='[total_siniestros (gold_viz4_ranking_distrital.csv)]' value='[gold_viz4_ranking_distrital.csv].[total_siniestros]' />
+          <map key='[total_siniestros]' value='[gold_viz2_siniestros_mensuales.csv].[total_siniestros]' />
+          <map key='[total_viajes]' value='[gold_viz1_viajes_mensuales.csv].[total_viajes]' />
+          <map key='[total_viajes_millones]' value='[gold_viz1_viajes_mensuales.csv].[total_viajes_millones]' />
+          <map key='[valor_absoluto]' value='[gold_viz3_series_normalizadas.csv].[valor_absoluto]' />
+          <map key='[valor_normalizado_0_100]' value='[gold_viz3_series_normalizadas.csv].[valor_normalizado_0_100]' />
+          <map key='[variacion_pct_mensual (gold_viz2_siniestros_mensuales.csv)]' value='[gold_viz2_siniestros_mensuales.csv].[variacion_pct_mensual]' />
+          <map key='[variacion_pct_mensual]' value='[gold_viz1_viajes_mensuales.csv].[variacion_pct_mensual]' />
+          <map key='[z_score]' value='[gold_viz3_series_normalizadas.csv].[z_score]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_MX&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_MX&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_MX&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_MX&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anio]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>anio</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mes_num</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mes_num]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>mes_num</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[anio_mes]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>anio_mes</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nombre_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[nombre_mes]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>nombre_mes</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_viajes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_viajes]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>total_viajes</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_viajes_millones</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_viajes_millones]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>total_viajes_millones</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>distancia_promedio_mi</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[distancia_promedio_mi]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>distancia_promedio_mi</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tarifa_promedio_usd</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[tarifa_promedio_usd]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>tarifa_promedio_usd</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>duracion_promedio_min</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[duracion_promedio_min]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>duracion_promedio_min</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>promedio_anual_viajes</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[promedio_anual_viajes]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>promedio_anual_viajes</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>variacion_pct_mensual</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[variacion_pct_mensual]</local-name>
+            <parent-name>[gold_viz1_viajes_mensuales.csv]</parent-name>
+            <remote-alias>variacion_pct_mensual</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anio (gold_viz2_siniestros_mensuales.csv)]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>anio</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mes_num</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mes_num (gold_viz2_siniestros_mensuales.csv)]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>mes_num</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[anio_mes (gold_viz2_siniestros_mensuales.csv)]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>anio_mes</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nombre_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[nombre_mes (gold_viz2_siniestros_mensuales.csv)]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>nombre_mes</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_siniestros</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_siniestros]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>total_siniestros</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_heridos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_heridos]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>total_heridos</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_fallecidos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_fallecidos]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>total_fallecidos</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>siniestros_por_100k_viajes</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[siniestros_por_100k_viajes]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>siniestros_por_100k_viajes</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>promedio_anual_siniestros</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[promedio_anual_siniestros]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>promedio_anual_siniestros</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>variacion_pct_mensual</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[variacion_pct_mensual (gold_viz2_siniestros_mensuales.csv)]</local-name>
+            <parent-name>[gold_viz2_siniestros_mensuales.csv]</parent-name>
+            <remote-alias>variacion_pct_mensual</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anio (gold_viz3_series_normalizadas.csv)]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>anio</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mes_num</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mes_num (gold_viz3_series_normalizadas.csv)]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>mes_num</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[anio_mes (gold_viz3_series_normalizadas.csv)]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>anio_mes</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nombre_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[nombre_mes (gold_viz3_series_normalizadas.csv)]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>nombre_mes</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>metrica</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[metrica]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>metrica</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>valor_absoluto</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[valor_absoluto]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>valor_absoluto</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>valor_normalizado_0_100</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[valor_normalizado_0_100]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>valor_normalizado_0_100</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>z_score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[z_score]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>z_score</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>indice_base_100</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[indice_base_100]</local-name>
+            <parent-name>[gold_viz3_series_normalizadas.csv]</parent-name>
+            <remote-alias>indice_base_100</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anio (gold_viz4_ranking_distrital.csv)]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>anio</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mes_num</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mes_num (gold_viz4_ranking_distrital.csv)]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>mes_num</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anio_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[anio_mes (gold_viz4_ranking_distrital.csv)]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>anio_mes</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nombre_mes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[nombre_mes (gold_viz4_ranking_distrital.csv)]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>nombre_mes</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>borough</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[borough]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>borough</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ranking_anual</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ranking_anual]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>ranking_anual</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_siniestros</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_siniestros (gold_viz4_ranking_distrital.csv)]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>total_siniestros</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_heridos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_heridos (gold_viz4_ranking_distrital.csv)]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>total_heridos</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_fallecidos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_fallecidos (gold_viz4_ranking_distrital.csv)]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>total_fallecidos</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_anual_borough</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_anual_borough]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>total_anual_borough</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pct_del_mes</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pct_del_mes]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>pct_del_mes</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pct_anual_borough</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pct_anual_borough]</local-name>
+            <parent-name>[gold_viz4_ranking_distrital.csv]</parent-name>
+            <remote-alias>pct_anual_borough</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='gold_viz1_viajes_mensuales.csv' datatype='table' name='[__tableau_internal_object_id__].[gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7]' role='measure' type='quantitative' />
+      <column caption='gold_viz2_siniestros_mensuales.csv' datatype='table' name='[__tableau_internal_object_id__].[gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F]' role='measure' type='quantitative' />
+      <column caption='gold_viz3_series_normalizadas.csv' datatype='table' name='[__tableau_internal_object_id__].[gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2]' role='measure' type='quantitative' />
+      <column caption='gold_viz4_ranking_distrital.csv' datatype='table' name='[__tableau_internal_object_id__].[gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87]' role='measure' type='quantitative' />
+      <column caption='Anio (Gold Viz2 Siniestros Mensuales.Csv)' datatype='integer' name='[anio (gold_viz2_siniestros_mensuales.csv)]' role='measure' type='quantitative' />
+      <column caption='Anio (Gold Viz3 Series Normalizadas.Csv)' datatype='integer' name='[anio (gold_viz3_series_normalizadas.csv)]' role='measure' type='quantitative' />
+      <column caption='Anio (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[anio (gold_viz4_ranking_distrital.csv)]' role='measure' type='quantitative' />
+      <column caption='Anio' datatype='integer' name='[anio]' role='measure' type='quantitative' />
+      <column caption='Anio Mes (Gold Viz2 Siniestros Mensuales.Csv)' datatype='string' name='[anio_mes (gold_viz2_siniestros_mensuales.csv)]' role='dimension' type='nominal' />
+      <column caption='Anio Mes (Gold Viz3 Series Normalizadas.Csv)' datatype='string' name='[anio_mes (gold_viz3_series_normalizadas.csv)]' role='dimension' type='nominal' />
+      <column caption='Anio Mes (Gold Viz4 Ranking Distrital.Csv)' datatype='string' name='[anio_mes (gold_viz4_ranking_distrital.csv)]' role='dimension' type='nominal' />
+      <column caption='Anio Mes' datatype='string' name='[anio_mes]' role='dimension' type='nominal' />
+      <column caption='Borough' datatype='string' name='[borough]' role='dimension' type='nominal' />
+      <column caption='Distancia Promedio Mi' datatype='real' name='[distancia_promedio_mi]' role='measure' type='quantitative' />
+      <column caption='Duracion Promedio Min' datatype='real' name='[duracion_promedio_min]' role='measure' type='quantitative' />
+      <column caption='Indice Base 100' datatype='real' name='[indice_base_100]' role='measure' type='quantitative' />
+      <column caption='Mes Num (Gold Viz2 Siniestros Mensuales.Csv)' datatype='integer' name='[mes_num (gold_viz2_siniestros_mensuales.csv)]' role='dimension' type='quantitative' />
+      <column caption='Mes Num (Gold Viz3 Series Normalizadas.Csv)' datatype='integer' name='[mes_num (gold_viz3_series_normalizadas.csv)]' role='dimension' type='quantitative' />
+      <column caption='Mes Num (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[mes_num (gold_viz4_ranking_distrital.csv)]' role='dimension' type='quantitative' />
+      <column caption='Mes Num' datatype='integer' name='[mes_num]' role='dimension' type='quantitative' />
+      <column caption='Metrica' datatype='string' name='[metrica]' role='dimension' type='nominal' />
+      <column caption='Nombre Mes (Gold Viz2 Siniestros Mensuales.Csv)' datatype='string' name='[nombre_mes (gold_viz2_siniestros_mensuales.csv)]' role='dimension' type='nominal' />
+      <column caption='Nombre Mes (Gold Viz3 Series Normalizadas.Csv)' datatype='string' name='[nombre_mes (gold_viz3_series_normalizadas.csv)]' role='dimension' type='nominal' />
+      <column caption='Nombre Mes (Gold Viz4 Ranking Distrital.Csv)' datatype='string' name='[nombre_mes (gold_viz4_ranking_distrital.csv)]' role='dimension' type='nominal' />
+      <column caption='Nombre Mes' datatype='string' name='[nombre_mes]' role='dimension' type='nominal' />
+      <column caption='Pct Anual Borough' datatype='real' name='[pct_anual_borough]' role='measure' type='quantitative' />
+      <column caption='Pct Del Mes' datatype='real' name='[pct_del_mes]' role='dimension' type='quantitative' />
+      <column caption='Promedio Anual Siniestros' datatype='real' name='[promedio_anual_siniestros]' role='measure' type='quantitative' />
+      <column caption='Promedio Anual Viajes' datatype='real' name='[promedio_anual_viajes]' role='measure' type='quantitative' />
+      <column caption='Ranking Anual' datatype='integer' name='[ranking_anual]' role='measure' type='quantitative' />
+      <column caption='Siniestros Por 100K Viajes' datatype='real' name='[siniestros_por_100k_viajes]' role='measure' type='quantitative' />
+      <column caption='Tarifa Promedio Usd' datatype='real' name='[tarifa_promedio_usd]' role='measure' type='quantitative' />
+      <column caption='Total Anual Borough' datatype='integer' name='[total_anual_borough]' role='measure' type='quantitative' />
+      <column caption='Total Fallecidos (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[total_fallecidos (gold_viz4_ranking_distrital.csv)]' role='measure' type='quantitative' />
+      <column caption='Total Fallecidos' datatype='integer' name='[total_fallecidos]' role='measure' type='quantitative' />
+      <column caption='Total Heridos (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[total_heridos (gold_viz4_ranking_distrital.csv)]' role='measure' type='quantitative' />
+      <column caption='Total Heridos' datatype='integer' name='[total_heridos]' role='measure' type='quantitative' />
+      <column caption='Total Siniestros (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[total_siniestros (gold_viz4_ranking_distrital.csv)]' role='measure' type='quantitative' />
+      <column caption='Total Siniestros' datatype='integer' name='[total_siniestros]' role='measure' type='quantitative' />
+      <column caption='Total Viajes' datatype='integer' name='[total_viajes]' role='measure' type='quantitative' />
+      <column caption='Total Viajes Millones' datatype='real' name='[total_viajes_millones]' role='measure' type='quantitative' />
+      <column caption='Valor Absoluto' datatype='real' name='[valor_absoluto]' role='measure' type='quantitative' />
+      <column caption='Valor Normalizado 0 100' datatype='real' name='[valor_normalizado_0_100]' role='measure' type='quantitative' />
+      <column caption='Variacion Pct Mensual (Gold Viz2 Siniestros Mensuales.Csv)' datatype='real' name='[variacion_pct_mensual (gold_viz2_siniestros_mensuales.csv)]' role='measure' type='quantitative' />
+      <column caption='Variacion Pct Mensual' datatype='real' name='[variacion_pct_mensual]' role='measure' type='quantitative' />
+      <column caption='Z Score' datatype='real' name='[z_score]' role='measure' type='quantitative' />
+      <column-instance column='[metrica]' derivation='None' name='[none:metrica:nk]' pivot='key' type='nominal' />
+      <group caption='Acción (Nombre Mes)' hidden='true' name='[Action (Nombre Mes)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[nombre_mes]' />
+        </groupfilter>
+      </group>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:metrica:nk]' type='palette'>
+            <map to='#e15759'>
+              <bucket>&quot;Siniestros Viales&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Viajes en Taxi&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Estados Unidos Mexicanos&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='gold_viz1_viajes_mensuales.csv' id='gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7'>
+            <properties context=''>
+              <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz1_viajes_mensuales.csv' table='[gold_viz1_viajes_mensuales#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+                  <column datatype='integer' name='anio' ordinal='0' />
+                  <column datatype='integer' name='mes_num' ordinal='1' />
+                  <column datatype='string' name='anio_mes' ordinal='2' />
+                  <column datatype='string' name='nombre_mes' ordinal='3' />
+                  <column datatype='integer' name='total_viajes' ordinal='4' />
+                  <column datatype='real' name='total_viajes_millones' ordinal='5' />
+                  <column datatype='real' name='distancia_promedio_mi' ordinal='6' />
+                  <column datatype='real' name='tarifa_promedio_usd' ordinal='7' />
+                  <column datatype='real' name='duracion_promedio_min' ordinal='8' />
+                  <column datatype='real' name='promedio_anual_viajes' ordinal='9' />
+                  <column datatype='real' name='variacion_pct_mensual' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+          <object caption='gold_viz2_siniestros_mensuales.csv' id='gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F'>
+            <properties context=''>
+              <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz2_siniestros_mensuales.csv' table='[gold_viz2_siniestros_mensuales#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+                  <column datatype='integer' name='anio' ordinal='0' />
+                  <column datatype='integer' name='mes_num' ordinal='1' />
+                  <column datatype='string' name='anio_mes' ordinal='2' />
+                  <column datatype='string' name='nombre_mes' ordinal='3' />
+                  <column datatype='integer' name='total_siniestros' ordinal='4' />
+                  <column datatype='integer' name='total_heridos' ordinal='5' />
+                  <column datatype='integer' name='total_fallecidos' ordinal='6' />
+                  <column datatype='real' name='siniestros_por_100k_viajes' ordinal='7' />
+                  <column datatype='real' name='promedio_anual_siniestros' ordinal='8' />
+                  <column datatype='real' name='variacion_pct_mensual' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+          <object caption='gold_viz3_series_normalizadas.csv' id='gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2'>
+            <properties context=''>
+              <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz3_series_normalizadas.csv' table='[gold_viz3_series_normalizadas#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+                  <column datatype='integer' name='anio' ordinal='0' />
+                  <column datatype='integer' name='mes_num' ordinal='1' />
+                  <column datatype='string' name='anio_mes' ordinal='2' />
+                  <column datatype='string' name='nombre_mes' ordinal='3' />
+                  <column datatype='string' name='metrica' ordinal='4' />
+                  <column datatype='real' name='valor_absoluto' ordinal='5' />
+                  <column datatype='real' name='valor_normalizado_0_100' ordinal='6' />
+                  <column datatype='real' name='z_score' ordinal='7' />
+                  <column datatype='real' name='indice_base_100' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+          <object caption='gold_viz4_ranking_distrital.csv' id='gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87'>
+            <properties context=''>
+              <relation connection='textscan.0tfhtuk1yr226p19tlh4505idfbu' name='gold_viz4_ranking_distrital.csv' table='[gold_viz4_ranking_distrital#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+                  <column datatype='integer' name='anio' ordinal='0' />
+                  <column datatype='integer' name='mes_num' ordinal='1' />
+                  <column datatype='string' name='anio_mes' ordinal='2' />
+                  <column datatype='string' name='nombre_mes' ordinal='3' />
+                  <column datatype='string' name='borough' ordinal='4' />
+                  <column datatype='integer' name='ranking_anual' ordinal='5' />
+                  <column datatype='integer' name='total_siniestros' ordinal='6' />
+                  <column datatype='integer' name='total_heridos' ordinal='7' />
+                  <column datatype='integer' name='total_fallecidos' ordinal='8' />
+                  <column datatype='integer' name='total_anual_borough' ordinal='9' />
+                  <column datatype='real' name='pct_del_mes' ordinal='10' />
+                  <column datatype='real' name='pct_anual_borough' ordinal='11' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[mes_num]' />
+              <expression op='[mes_num (gold_viz2_siniestros_mensuales.csv)]' />
+            </expression>
+            <first-end-point object-id='gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7' />
+            <second-end-point object-id='gold_viz2_siniestros_mensuales.csv_B63813853A9C4861B754759F7E263F6F' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[mes_num]' />
+              <expression op='[mes_num (gold_viz3_series_normalizadas.csv)]' />
+            </expression>
+            <first-end-point object-id='gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7' />
+            <second-end-point object-id='gold_viz3_series_normalizadas.csv_B1125A377744473CB0A10EF91EBDC3E2' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[mes_num]' />
+              <expression op='[mes_num (gold_viz4_ranking_distrital.csv)]' />
+            </expression>
+            <first-end-point object-id='gold_viz1_viajes_mensuales.csv_3C61F739A40E4634AFD6E39BCB7A27D7' />
+            <second-end-point object-id='gold_viz4_ranking_distrital.csv_8B60E18A72C043939D571EFAD5C15A87' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.1mqxhta1cw7lfu166jhty1u86gc8'>
+      <datasources>
+        <datasource caption='gold_viz1_viajes_mensuales+' name='federated.1mqxhta1cw7lfu166jhty1u86gc8' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1mqxhta1cw7lfu166jhty1u86gc8'>
+        <column caption='Nombre Mes' datatype='string' name='[nombre_mes]' role='dimension' type='nominal' />
+        <column-instance column='[nombre_mes]' derivation='None' name='[none:nombre_mes:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]'>
+        <groupfilter function='level-members' level='[none:nombre_mes:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <actions>
+    <action caption='Filtro 2 (generado)' name='[Action2_361C2A14B96E43689C2B22C01C0C1D8E]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Siniestros por mes' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filtro 1 (generado)' name='[Action2_AFF746B4D1334EA28872082B95A021A0]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Viajes por mes' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Ranking Distrital'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Ranking Distrital de Siniestros Viales (2025)</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>5 distritos oficiales (excluye 7,100 registros sin distrito = 8.30%)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='gold_viz1_viajes_mensuales+' name='federated.1mqxhta1cw7lfu166jhty1u86gc8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1mqxhta1cw7lfu166jhty1u86gc8'>
+            <column caption='Borough' datatype='string' name='[borough]' role='dimension' type='nominal' />
+            <column caption='Nombre Mes' datatype='string' name='[nombre_mes]' role='dimension' type='nominal' />
+            <column-instance column='[borough]' derivation='None' name='[none:borough:nk]' pivot='key' type='nominal' />
+            <column-instance column='[nombre_mes]' derivation='None' name='[none:nombre_mes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total_siniestros (gold_viz4_ranking_distrital.csv)]' derivation='Sum' name='[pcto:sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Columns' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[total_fallecidos (gold_viz4_ranking_distrital.csv)]' derivation='Sum' name='[sum:total_fallecidos (gold_viz4_ranking_distrital.csv):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_heridos (gold_viz4_ranking_distrital.csv)]' derivation='Sum' name='[sum:total_heridos (gold_viz4_ranking_distrital.csv):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_siniestros (gold_viz4_ranking_distrital.csv)]' derivation='Sum' name='[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' pivot='key' type='quantitative' />
+            <column caption='Total Fallecidos (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[total_fallecidos (gold_viz4_ranking_distrital.csv)]' role='measure' type='quantitative' />
+            <column caption='Total Heridos (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[total_heridos (gold_viz4_ranking_distrital.csv)]' role='measure' type='quantitative' />
+            <column caption='Total Siniestros (Gold Viz4 Ranking Distrital.Csv)' datatype='integer' name='[total_siniestros (gold_viz4_ranking_distrital.csv)]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:borough:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' scope='cols' value='Total Siniestros' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' />
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_heridos (gold_viz4_ranking_distrital.csv):qk]' />
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_fallecidos (gold_viz4_ranking_distrital.csv):qk]' />
+              <text column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[pcto:sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' />
+              <text column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:borough:nk]</rows>
+        <cols>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]</cols>
+      </table>
+      <simple-id uuid='{FCC8BE1A-5863-4DE8-A58C-9CA551A36A3F}' />
+    </worksheet>
+    <worksheet name='Series Normalizadas'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Comparación de Series Normalizadas (Min-Max 0–100) | Pearson r = 0.7413</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='gold_viz1_viajes_mensuales+' name='federated.1mqxhta1cw7lfu166jhty1u86gc8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1mqxhta1cw7lfu166jhty1u86gc8'>
+            <column caption='Anio Mes' datatype='string' name='[anio_mes]' role='dimension' type='nominal' />
+            <column-instance column='[valor_normalizado_0_100]' derivation='Avg' name='[avg:valor_normalizado_0_100:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[z_score]' derivation='Avg' name='[avg:z_score:qk]' pivot='key' type='quantitative' />
+            <column caption='Metrica' datatype='string' name='[metrica]' role='dimension' type='nominal' />
+            <column-instance column='[anio_mes]' derivation='Min' name='[min:anio_mes:nk]' pivot='key' type='nominal' />
+            <column caption='Nombre Mes' datatype='string' name='[nombre_mes]' role='dimension' type='nominal' />
+            <column-instance column='[metrica]' derivation='None' name='[none:metrica:nk]' pivot='key' type='nominal' />
+            <column-instance column='[nombre_mes]' derivation='None' name='[none:nombre_mes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[valor_absoluto]' derivation='Sum' name='[sum:valor_absoluto:qk]' pivot='key' type='quantitative' />
+            <column caption='Valor Absoluto' datatype='real' name='[valor_absoluto]' role='measure' type='quantitative' />
+            <column caption='Valor Normalizado 0 100' datatype='real' name='[valor_normalizado_0_100]' role='measure' type='quantitative' />
+            <column caption='Z Score' datatype='real' name='[z_score]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]' direction='ASC' using='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[min:anio_mes:nk]' />
+          <slices>
+            <column>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[avg:valor_normalizado_0_100:qk]' field-type='quantitative' max='100.02712974318918' min='-0.0064931375879695441' range-type='fixed' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[avg:valor_normalizado_0_100:qk]' scope='rows' value='Índice Min-Max (0–100)' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:metrica:nk]' />
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:valor_absoluto:qk]' />
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[avg:z_score:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[avg:valor_normalizado_0_100:qk]</rows>
+        <cols>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]</cols>
+      </table>
+      <simple-id uuid='{36F67199-F52F-47C9-BD9D-CB29021D7E66}' />
+    </worksheet>
+    <worksheet name='Siniestros por mes'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Siniestros Viales Mensuales en NYC (2025)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='gold_viz1_viajes_mensuales+' name='federated.1mqxhta1cw7lfu166jhty1u86gc8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1mqxhta1cw7lfu166jhty1u86gc8'>
+            <column caption='Mes Num' datatype='integer' name='[mes_num]' role='dimension' type='quantitative' />
+            <column-instance column='[mes_num]' derivation='Min' name='[min:mes_num:qk]' pivot='key' type='quantitative' />
+            <column caption='Nombre Mes' datatype='string' name='[nombre_mes]' role='dimension' type='nominal' />
+            <column-instance column='[nombre_mes]' derivation='None' name='[none:nombre_mes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total_fallecidos]' derivation='Sum' name='[sum:total_fallecidos:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_heridos]' derivation='Sum' name='[sum:total_heridos:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_siniestros]' derivation='Sum' name='[sum:total_siniestros:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Fallecidos' datatype='integer' name='[total_fallecidos]' role='measure' type='quantitative' />
+            <column caption='Total Heridos' datatype='integer' name='[total_heridos]' role='measure' type='quantitative' />
+            <column caption='Total Siniestros' datatype='integer' name='[total_siniestros]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]' direction='ASC' using='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[min:mes_num:qk]' />
+          <slices>
+            <column>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros:qk]' field-type='quantitative' max='9629' min='48' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_heridos:qk]' />
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_fallecidos:qk]' />
+            </encodings>
+            <reference-line axis-column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros:qk]' enable-instant-analytics='true' formula='average' id='refline0' label-type='automatic' probability='95' scope='per-table' value-column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#e15759' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros:qk]</rows>
+        <cols>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]</cols>
+      </table>
+      <simple-id uuid='{48D80E96-E438-4B7B-ACC4-ACFB4C2BEEC5}' />
+    </worksheet>
+    <worksheet name='Viajes por mes'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Demanda Mensual de Taxis Amarillos en NYC (2025)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='gold_viz1_viajes_mensuales+' name='federated.1mqxhta1cw7lfu166jhty1u86gc8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1mqxhta1cw7lfu166jhty1u86gc8'>
+            <column caption='Distancia Promedio Mi' datatype='real' name='[distancia_promedio_mi]' role='measure' type='quantitative' />
+            <column caption='Mes Num' datatype='integer' name='[mes_num]' role='dimension' type='quantitative' />
+            <column-instance column='[mes_num]' derivation='Min' name='[min:mes_num:qk]' pivot='key' type='quantitative' />
+            <column caption='Nombre Mes' datatype='string' name='[nombre_mes]' role='dimension' type='nominal' />
+            <column-instance column='[nombre_mes]' derivation='None' name='[none:nombre_mes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[distancia_promedio_mi]' derivation='Sum' name='[sum:distancia_promedio_mi:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[tarifa_promedio_usd]' derivation='Sum' name='[sum:tarifa_promedio_usd:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_viajes]' derivation='Sum' name='[sum:total_viajes:qk]' pivot='key' type='quantitative' />
+            <column caption='Tarifa Promedio Usd' datatype='real' name='[tarifa_promedio_usd]' role='measure' type='quantitative' />
+            <column caption='Total Viajes' datatype='integer' name='[total_viajes]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]' direction='ASC' using='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[min:mes_num:qk]' />
+          <slices>
+            <column>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_viajes:qk]' field-type='quantitative' max='4712502' min='405837' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:tarifa_promedio_usd:qk]' />
+              <tooltip column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:distancia_promedio_mi:qk]' />
+            </encodings>
+            <reference-line axis-column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_viajes:qk]' enable-instant-analytics='true' formula='average' id='refline0' label-type='automatic' probability='95' scope='per-table' value-column='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_viajes:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f1ce63' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_viajes:qk]</rows>
+        <cols>[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]</cols>
+      </table>
+      <simple-id uuid='{3065C8D5-C366-467D-9AA0-ED4DB74D7158}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='768' maxwidth='1366' minheight='768' minwidth='1366' preset-index='0' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='gold_viz1_viajes_mensuales+' name='federated.1mqxhta1cw7lfu166jhty1u86gc8' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1mqxhta1cw7lfu166jhty1u86gc8'>
+        <column caption='Nombre Mes' datatype='string' name='[nombre_mes]' role='dimension' type='nominal' />
+        <column-instance column='[nombre_mes]' derivation='None' name='[none:nombre_mes:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='84635' id='11' param='horz' type-v2='layout-flow' w='98828' x='586' y='14323'>
+            <zone h='84635' id='9' type-v2='layout-basic' w='90336' x='586' y='14323'>
+              <zone h='42318' id='6' name='Viajes por mes' w='45168' x='586' y='14323'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='42318' id='7' name='Siniestros por mes' w='45168' x='45754' y='14323'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='42317' id='8' name='Series Normalizadas' w='45168' x='586' y='56641'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='42317' id='13' name='Ranking Distrital' w='45168' x='45754' y='56641'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='116' h='84635' id='10' is-fixed='true' param='vert' type-v2='layout-flow' w='8492' x='90922' y='14323'>
+              <zone h='9375' id='12' name='Series Normalizadas' pane-specification-id='0' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:metrica:nk]' type-v2='color' w='8492' x='90922' y='14323'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='9506' id='14' name='Ranking Distrital' pane-specification-id='1' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' type-v2='color' w='8492' x='90922' y='23698'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='7943' id='15' mode='checkdropdown' name='Viajes por mes' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]' type-v2='filter' values='database' w='8492' x='90922' y='33204'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone forceUpdate='true' h='13281' id='5' type-v2='text' w='98828' x='586' y='1042'>
+            <formatted-text>
+              <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='18'>Movilidad y Seguridad Vial en Nueva York (2025)</run>
+              <run fontalignment='1'>Æ&#10;</run>
+              <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Autor: Luis Gerardo Ruiz Torres | Fuentes: NYC TLC Yellow Taxi &amp; NYC Open Data – Motor Vehicle Collisions (2025)</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1450' minheight='1450' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='17' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97916' id='16' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
+                <zone forceUpdate='true' h='13281' id='5' type-v2='text' w='98828' x='586' y='1042'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='18'>Movilidad y Seguridad Vial en Nueva York (2025)</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Autor: Luis Gerardo Ruiz Torres | Fuentes: NYC TLC Yellow Taxi &amp; NYC Open Data – Motor Vehicle Collisions (2025)</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7943' id='15' mode='checkdropdown' name='Viajes por mes' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:nombre_mes:nk]' type-v2='filter' values='database' w='8492' x='90922' y='33204'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='42318' id='6' is-fixed='true' name='Viajes por mes' w='45168' x='586' y='14323'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='42318' id='7' is-fixed='true' name='Siniestros por mes' w='45168' x='45754' y='14323'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='42317' id='8' is-fixed='true' name='Series Normalizadas' w='45168' x='586' y='56641'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9375' id='12' name='Series Normalizadas' pane-specification-id='0' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:metrica:nk]' type-v2='color' w='8492' x='90922' y='14323'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='42317' id='13' is-fixed='true' name='Ranking Distrital' w='45168' x='45754' y='56641'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9506' id='14' name='Ranking Distrital' pane-specification-id='1' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' type-v2='color' w='8492' x='90922' y='23698'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{1E28FFED-233A-4E04-9710-49E14CE63250}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='37'>
+    <window class='worksheet' name='Viajes por mes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{27C79F97-83CA-4704-99E8-273F03C245DA}' />
+    </window>
+    <window class='worksheet' name='Siniestros por mes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{D1D5C2B0-8FF9-47D7-95BE-B833B22D583F}' />
+    </window>
+    <window class='worksheet' name='Series Normalizadas'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='174'>
+            <card pane-specification-id='0' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[none:metrica:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{88215BC7-C941-4EDE-A8B5-C8DE42CBA9C0}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Ranking Distrital'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Series Normalizadas'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Siniestros por mes'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Viajes por mes'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{382BA6F0-166B-4A34-918F-E3EB2655782E}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Ranking Distrital'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='174'>
+            <card pane-specification-id='1' param='[federated.1mqxhta1cw7lfu166jhty1u86gc8].[sum:total_siniestros (gold_viz4_ranking_distrital.csv):qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{624C2781-66B1-4887-A697-BB9DC0925B6C}' />
+    </window>
+  </windows>
+</workbook>
