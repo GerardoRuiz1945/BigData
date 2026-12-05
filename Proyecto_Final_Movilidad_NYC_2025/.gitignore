@@ -1,0 +1,59 @@
+# =============================================================================
+# Proyecto Final — Movilidad NYC 2025
+# Regla base: NO se versionan datos crudos, intermedios ni archivos pesados.
+# Solo se versionan los 4 CSV agregados de data_gold_tableau/.
+# =============================================================================
+
+# --- Datos crudos e intermedios (Bronze / Silver / staging) ---
+data/
+raw/
+bronze/
+silver/
+landing/
+staging/
+tmp/
+temp/
+
+# --- Formatos de datos pesados ---
+*.parquet
+*.orc
+*.avro
+*.delta
+*.snappy
+*.crc
+_delta_log/
+*.gz
+*.zip
+*.7z
+*.tar
+
+# --- CSV: se ignoran todos, excepto los 4 agregados de data_gold_tableau/ ---
+*.csv
+!data_gold_tableau/*.csv
+
+# --- Tableau: se conserva el .twbx, se excluyen extractos y temporales ---
+*.twb~
+*.hyper
+*.tde
+
+# --- Entornos virtuales y caché de Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Secretos y credenciales (Databricks, nube) ---
+.env
+.env.*
+.databrickscfg
+*.pem
+*.key
+.azure/
+
+# --- Archivos del sistema y del editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
